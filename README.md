@@ -10,7 +10,7 @@ Personally, I use [Violentmonkey](https://violentmonkey.github.io). It's open-so
 |---|---|---|
 | Reddit : Auto-Clear Search History | Automatically deletes your Reddit search history from your account and the local cache, and blocks Reddit from saving it locally again. | [Install](https://raw.githubusercontent.com/decipherd/userscripts/main/scripts/reddit-auto-clear-search-history.user.js) |
 
-# Installing
+## Installing
 
 You'll need a userscript manager in your browser. Any of the popular ones will do.
 
